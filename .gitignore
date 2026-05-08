@@ -1,0 +1,46 @@
+# User data and sensitive information
+*.json
+*.csv
+*.xlsx
+*.xls
+*.pdf
+
+# Receipts and processed images
+receipts/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# OS specific
+Thumbs.db
+.DS_Store
